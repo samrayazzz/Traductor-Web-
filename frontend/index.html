@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traductor Español-Inglés</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Traductor Español ↔ Inglés</h1>
+
+    <div class="translate-box">
+      <textarea id="inputText" placeholder="Escribe el texto aquí..."></textarea>
+      <select id="fromLang">
+        <option value="es">Español → Inglés</option>
+        <option value="en">Inglés → Español</option>
+      </select>
+      <button id="translateBtn">Traducir</button>
+      <textarea id="outputText" placeholder="Traducción..." readonly></textarea>
+    </div>
+
+    <hr />
+
+    <h2>📚 Administrar Palabras</h2>
+    <form id="addWordForm">
+      <input type="text" id="spanish" placeholder="Español" required />
+      <input type="text" id="english" placeholder="Inglés" required />
+      <input type="text" id="context" placeholder="Contexto (opcional)" />
+      <button type="submit">Agregar palabra</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Español</th>
+          <th>Inglés</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="wordsTable"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
